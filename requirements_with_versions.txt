@@ -78,7 +78,7 @@ solara==1.56.0
 pywhatkit==5.4
 mutagen==1.47.0
 Unidecode==1.4.0
-Ball==0.2.9
+Ball==0.3.0
 pynput==1.8.1
 gTTS==2.5.4
 ccxt==4.5.31
